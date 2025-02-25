@@ -1,0 +1,3 @@
+Welcome to the Zap42 wiki!
+Coming Soon....
+-- Zap12
